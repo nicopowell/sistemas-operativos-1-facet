@@ -1,0 +1,1 @@
+# Escriba, compile y ejecute un programa en lenguaje C que permita abrir un archivo de texto, el cual debe contener al menos diez líneas con la misma cantidad de caracteres cada una (al menos veinte).

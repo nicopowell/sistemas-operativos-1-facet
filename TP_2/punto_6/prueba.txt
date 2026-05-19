@@ -1,0 +1,2 @@
+linea 1, prueba archivo de texto
+linea 2, lorem ipsum

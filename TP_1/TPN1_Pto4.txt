@@ -1,0 +1,20 @@
+Muestra por cada fila un archivo, directorio o link, por ejemplo:
+drwxr-xr-x.   1 root root   20 Jan 15 21:00 home
+
+donde la primera columna indica el tipo de archivo en el primer caracter, siendo:
+	- para archivos
+	d para directorios
+	l para enlace simbolico
+luego siguen 3 grupos de 3 caracteres (rwx) que indican los permisos de dicho archivo, siendo un - que no tiene ese permiso y siendo r (lectura), w (escritura), (ejecucion), donde los primeros 3 son para el dueño, el 2do para el grupo y el 3ro para otros
+
+La 2da columna muestra cantidad de enlaces duros
+
+La 3ra es el usuario propietario
+
+La cuarta es el grupo propietario
+
+La 5ta es el tamaño en bytes
+
+La 6 la fecha y hora de modificacion
+
+

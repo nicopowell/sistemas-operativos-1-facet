@@ -1,0 +1,1 @@
+Al ejecutar htop en la terminal se muestra una interfaz interactiva con el uso del CPU, memoria, procesos activos y su consumo de recursos en tiempo real; es muy similar al Administrador de tareas de Windows o el Monitor del Sistema en Linux

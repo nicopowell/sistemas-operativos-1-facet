@@ -1,0 +1,5 @@
+1. La terminal emite un sonido como que no hace nada
+2. Muestra que coincidencias encuentra que comiencen con "D" y las muestra
+3. El símbolo ~ que aparece representa el directorio personal (home), por ejemplo /home/nicopowell
+4. al escribir nano T y presionar Tab, la terminal intenta autocompletar un nombre de archivo que empiece con “T”
+5. nano es un editor de texto en terminal, otras opciones son por ejemplo vim

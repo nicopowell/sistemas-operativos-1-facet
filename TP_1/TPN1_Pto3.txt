@@ -1,0 +1,23 @@
+a) Pestaña procesos
+	Podemos observar el listado de todos los procesos activos en el sistema.
+	Tienen columnas para nombre, id, % de cpu, cantidad de memoria y disco
+
+b) Pestaña Recursos
+	Podemos observar como estan los recursos de nuestro sistema. En mi caso tenemos:
+	- CPU: Grafico de % de uso de cada nucleo (4 actualmente)
+	- Memory and Swap: Vemos porcentaje de uso de la memoria
+	- Network: Vemos velocidad de bajada y subida de datos y total transmitido
+	- Disk: Vemos velocidad de lectura y escritura actual y total de leidos y escritos
+
+c) Pestaña Sistema de Archivos
+	Aqui observamos datos sobre las particiones o secciones del disco con su almacenamiento y cantidad usada
+	En mi caso hay 3:
+	- /dev/sda3: cuyo directorio es /
+	- /dev/sda2: cuyo directorio es /boot
+	- /dev/sda3: con el directorio /home
+	
+d) Lo que sucede es que le manda una señal al proceso para su terminación, por lo que el navegador logra guardar las pestañas abiertas para su proxima apertura
+
+e) Lo que pasa es que ahora terminamos forzosamente su ejecucion, por lo que al proceso no le dimos lugar a hacer un cierre controlado
+
+f) En Linux, la diferencia entre finalizar un proceso y matar un proceso radica en la forma en que se lo detiene: finalizar un proceso implica enviarle una señal como SIGTERM, que es una solicitud “suave” para que el proceso termine por sí mismo, permitiéndole cerrar archivos, guardar datos y liberar recursos, e incluso pudiendo ser manejada o ignorada por el programa; en cambio, matar un proceso significa enviar una señal como SIGKILL, que lo elimina de manera inmediata y forzada sin darle oportunidad de ejecutar ninguna limpieza, lo que puede provocar pérdida de datos o inconsistencias, por lo que en la práctica siempre se recomienda intentar primero finalizarlo y recurrir a matarlo solo si no responde.

@@ -1,0 +1,1 @@
+Al ejecutar ifconfig en la terminal se muestra información sobre las interfaces de red del sistema, como por ejemplo eth0, wlan0 o lo (loopback), incluyendo datos como la dirección IP, máscara de red, dirección MAC, paquetes transmitidos/recibidos y estado de la interfaz (activa o no); básicamente sirve para ver cómo está configurada la red en tu máquina.
